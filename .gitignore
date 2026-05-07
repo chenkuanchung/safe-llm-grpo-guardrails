@@ -1,0 +1,8 @@
+# 忽略模型訓練輸出與權重
+**/grpo_safety_output/
+**/*.safetensors
+**/*.bin
+**/*.pt
+
+# 忽略 Python 暫存檔
+__pycache__/
